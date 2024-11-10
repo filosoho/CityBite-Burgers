@@ -1,6 +1,10 @@
 # CityBite Burgers Website
 
-Welcome to the CityBite Burgers website repository! This project showcases a modern and user-friendly web development project aimed at bringing the culinary world of CityBite Burgers to life.
+A responsive, single-page web application for a burger restaurant, showcasing a modern and user-friendly design. Built with **HTML** and **SCSS** to demonstrate a performant and visually appealing front-end architecture.
+
+## Deployed version
+
+You can access the deployed version of the app here: [CityBite Burgers](https://citybite-burgers.netlify.app)
 
 ## Overview
 
@@ -8,24 +12,78 @@ The CityBite Burgers website is designed to provide a seamless and visually appe
 
 ## Features
 
-- **Sleek Design:** The website boasts a modern and enticing design, creating an attractive online presence for CityBite Burgers.
+- **Responsive Layout**: Designed for optimal viewing on desktop, tablet, and mobile devices.
+- **Intuitive Navigation**: A clean and accessible user interface for seamless navigation.
+- **Menu Display**: Includes sections for burgers, sides, desserts, and beverages.
+- **Modular SCSS Architecture**: Well-organized, reusable styles with component-based SCSS structure.
+- **Performance-Focused**: Lightweight structure with minimal dependencies for faster load times.
 
-- **User-Friendly Interface:** With a focus on seamless navigation, the site ensures a user-friendly experience for visitors.
+## Technologies Used
 
-- **Interactive Menu:** The menu section is interactive, featuring captivating images and descriptions of delicious burgers.
+- **HTML5**: For semantic and accessible markup.
+- **SCSS**: For structured, reusable and maintainable styling.
+- **Netlify**: For continuous deployment and hosting.
 
-- **Responsive Layout:** The website adapts effortlessly to various devices, ensuring accessibility for users on the go.
+## Getting Started
 
-- **Visually Stunning Cards:** Card displays strike a balance between style and functionality, offering an engaging glimpse into the culinary world of CityBite Burgers.
+### Prerequisites
 
-## Usage
+To work with the project locally, you’ll need basic knowledge of HTML and SCSS. Install **Sass** to compile SCSS into CSS.
 
-Open the Website:
+### Installation
 
-  - Got to: https://citybite-burgers.netlify.app  
-  - Explore the site and enjoy the CityBite Burgers experience!
+1. **Clone the repository**:
 
+   ```bash
+   git clone https://github.com/filosoho/CityBite-Burgers.git
+   ```
 
-## Contribute:
+   ```bash
+   cd CityBite-Burgers
+   ```
 
-Found a bug or have a feature in mind? Feel free to contribute by opening an issue or submitting a pull request.
+2. **Install Sass** (if not already installed):
+
+   ```bash
+   npm install -g sass
+   ```
+
+3. **Compile SCSS**:
+   Navigate to the project directory and run:
+
+   ```bash
+   sass assets/styles/main.scss assets/styles/main.css
+   ```
+
+   This will compile the SCSS into a single CSS file.
+
+4. **Open `index.html`** in your browser to view the site locally.
+
+## Scripts
+
+The project includes npm scripts for compiling and watching SCSS files.
+
+- **Compile SCSS**: Run this command to manually compile SCSS to CSS:
+
+  ```bash
+  npm run compile:sass
+  ```
+
+- **Watch SCSS**: Use this command to automatically compile SCSS whenever changes are detected:
+
+  ```bash
+  npm run watch:sass
+  ```
+
+## Contributing
+
+If you would like to contribute:
+
+1. Fork the repository.
+2. Create a feature branch (`feature/your-feature-name`).
+3. Commit your changes and push the branch.
+4. Submit a Pull Request with a description of your changes.
+
+---
+
+CityBite Burgers demonstrates best practices in front-end development using SCSS and HTML, with an emphasis on responsiveness and user experience. Explore, enjoy, and contribute!
