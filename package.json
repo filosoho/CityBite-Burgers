@@ -10,7 +10,7 @@
   "author": "",
   "license": "ISC",
   "devDependencies": {
-    "nodemon": "^3.0.1",
-    "sass": "^1.79.4"
+    "nodemon": "^3.1.15",
+    "sass": "^1.109.0"
   }
 }
